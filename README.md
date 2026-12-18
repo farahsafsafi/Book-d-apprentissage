@@ -22,7 +22,7 @@ Style **Bauhaus** : formes géométriques, aplats de couleur, typographie massiv
 | 🟢 Vert | Schneider Electric |
 | 🩷 Rose | ITII Pays de la Loire |
 
-## 🛠️ Fonctionnalités
+## Fonctionnalités
 
 - Barre de navigation « machine temporelle » avec horloge animée et barre de progression
 - Navigation au clavier (← →)
